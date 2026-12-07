@@ -28,11 +28,6 @@ python -m http.server 8000
 
 Then visit `http://localhost:8000`.
 
-## Publish with GitHub Pages
-
-Upload the contents of this project folder directly to the root of a public GitHub repository. In the repository, open **Settings → Pages** and select **Deploy from a branch**, branch `main`, folder `/(root)`. The entry file `index.html` is already at the project root.
-
-The eventual GitHub repository and Pages address depend on the repository name and account where the project is published; they are intentionally not hard-coded into this reusable website package.
 
 ## Enquiry form
 
